@@ -1,0 +1,124 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #fff; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; font-family: var(--font-sans); }
+  .nav { display: flex; align-items: baseline; justify-content: space-between; padding: 40px 0 40px; border-bottom: 0.5px solid #000; }
+  .logo { font-size: 15px; font-weight: 500; letter-spacing: -0.02em; color: #000; }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a { font-size: 13px; color: #888; text-decoration: none; transition: color 0.15s; }
+  .nav-links a:hover { color: #000; }
+  .hero { padding: 64px 0 56px; border-bottom: 0.5px solid #e0e0e0; }
+  .hero-tag { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #888; margin-bottom: 20px; }
+  .hero-title { font-size: 38px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; color: #000; max-width: 560px; margin-bottom: 16px; }
+  .hero-meta { font-size: 12px; color: #999; display: flex; gap: 16px; }
+  .hero-meta span { display: flex; align-items: center; gap: 4px; }
+  .hero:hover .hero-title { color: #333; cursor: pointer; }
+  .section-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #bbb; padding: 40px 0 24px; border-bottom: 0.5px solid #e0e0e0; }
+  .articles { }
+  .article { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 24px; padding: 22px 0; border-bottom: 0.5px solid #e0e0e0; cursor: pointer; transition: opacity 0.15s; }
+  .article:hover { opacity: 0.5; }
+  .article-left { display: flex; flex-direction: column; gap: 6px; }
+  .article-tag { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #bbb; }
+  .article-title { font-size: 16px; font-weight: 500; letter-spacing: -0.02em; color: #000; line-height: 1.3; }
+  .article-desc { font-size: 13px; color: #999; line-height: 1.5; max-width: 480px; }
+  .article-date { font-size: 12px; color: #ccc; white-space: nowrap; }
+  .footer { padding: 48px 0 40px; display: flex; justify-content: space-between; align-items: center; }
+  .footer-left { font-size: 12px; color: #ccc; }
+  .footer-right { font-size: 12px; color: #ccc; display: flex; gap: 20px; }
+  .footer-right a { color: #ccc; text-decoration: none; }
+  .footer-right a:hover { color: #000; }
+  .dot { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: #000; margin-right: 2px; position: relative; top: -1px; }
+</style>
+
+<div class="wrap">
+  <nav class="nav">
+    <div class="logo"><span class="dot"></span>skill+taste</div>
+    <div class="nav-links">
+      <a href="#">writing</a>
+      <a href="#">projects</a>
+      <a href="#">about</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-tag">latest</div>
+    <div class="hero-title">Why most design systems fail before they ship</div>
+    <div class="hero-meta">
+      <span>Mar 28, 2026</span>
+      <span>·</span>
+      <span>Product</span>
+      <span>·</span>
+      <span>6 min</span>
+    </div>
+  </div>
+
+  <div class="section-label">All posts</div>
+
+  <div class="articles">
+
+    <div class="article">
+      <div class="article-left">
+        <div class="article-tag">Engineering</div>
+        <div class="article-title">The constraint that shaped Dots' entire architecture</div>
+        <div class="article-desc">One decision made early — no drag, only intent — cascaded into every interaction model we built after.</div>
+      </div>
+      <div class="article-date">Mar 14</div>
+    </div>
+
+    <div class="article">
+      <div class="article-left">
+        <div class="article-tag">Process</div>
+        <div class="article-title">On choosing boring tools for interesting problems</div>
+        <div class="article-desc">Why I use vanilla HTML for the blog, Django for the backend, and reach for abstraction only when it earns its weight.</div>
+      </div>
+      <div class="article-date">Feb 27</div>
+    </div>
+
+    <div class="article">
+      <div class="article-left">
+        <div class="article-tag">Design</div>
+        <div class="article-title">Naming things is not a soft skill</div>
+        <div class="article-desc">Product names, variable names, domain names. The same rigor applies. A name is a compressed argument.</div>
+      </div>
+      <div class="article-date">Feb 11</div>
+    </div>
+
+    <div class="article">
+      <div class="article-left">
+        <div class="article-tag">Engineering</div>
+        <div class="article-title">Building a Chrome extension with a side panel: what the docs don't tell you</div>
+        <div class="article-desc">Viewport constraints, storage tradeoffs, and why the side panel API is both the right choice and a constant headache.</div>
+      </div>
+      <div class="article-date">Jan 30</div>
+    </div>
+
+    <div class="article">
+      <div class="article-left">
+        <div class="article-tag">Positioning</div>
+        <div class="article-title">PureRef users already think spatially. We just built what comes next.</div>
+        <div class="article-desc">Finding your first hundred users means finding people who already have the mental model. The rest is vocabulary.</div>
+      </div>
+      <div class="article-date">Jan 18</div>
+    </div>
+
+    <div class="article">
+      <div class="article-left">
+        <div class="article-tag">Process</div>
+        <div class="article-title">The post-mortem format I use to document every build decision</div>
+        <div class="article-desc">Orient. Motivate. Think. Surprise. Show. Reflect. A structure that forces honesty about tradeoffs.</div>
+      </div>
+      <div class="article-date">Jan 4</div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <div class="footer-left">© 2026 skill+taste</div>
+    <div class="footer-right">
+      <a href="#">twitter</a>
+      <a href="#">github</a>
+      <a href="#">rss</a>
+    </div>
+  </div>
+</div>
